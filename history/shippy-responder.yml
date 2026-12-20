@@ -1,7 +1,7 @@
 url: https://snoopy-team-api.shippy-ops.workers.dev/slack/health
 status: up
 code: 200
-responseTime: 503
-lastUpdated: 2026-12-19T01:45:36.044Z
+responseTime: 348
+lastUpdated: 2026-12-20T01:29:46.337Z
 startTime: 2026-10-07T13:36:48.283Z
 generator: Upptime <https://github.com/upptime/upptime>
